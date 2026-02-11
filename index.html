@@ -1,0 +1,672 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
+  <title>Nafiur Rahman Purno · Bangladesh National Party</title>
+  <!-- Google Fonts: professional Inter -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <!-- Font Awesome 6 (free icons) -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <style>
+    /* ---------- MODERN RESET & VARIABLES ---------- */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      background-color: #fcfcfd;
+      color: #1e293b;
+      line-height: 1.6;
+    }
+
+    .container {
+      width: 90%;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    /* ---------- HIGHLIGHT HEADER (with NEW header image) ---------- */
+    .party-highlight {
+      background: linear-gradient(135deg, #006233 0%, #024e29 100%);
+      color: white;
+      padding: 0.7rem 0;
+      text-align: center;
+      border-bottom: 4px solid #f5c542;
+      font-weight: 700;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+    }
+
+    .party-highlight .container {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    /* 🔵 NEW: Header image (BNP logo/flag style) */
+    .header-img {
+      height: 42px;
+      width: auto;
+      border-radius: 8px;
+      border: 2px solid rgba(255,255,255,0.3);
+      background: white;
+      object-fit: cover;
+    }
+
+    .party-highlight i {
+      font-size: 1.4rem;
+      color: #ffe484;
+    }
+
+    .party-text {
+      font-size: 1.35rem;
+      font-weight: 800;
+      text-shadow: 1px 1px 0 rgba(0,0,0,0.1);
+      background: rgba(255,255,255,0.1);
+      padding: 0.3rem 1.2rem;
+      border-radius: 40px;
+      display: inline-block;
+      backdrop-filter: blur(2px);
+    }
+
+    /* ---------- NAVIGATION ---------- */
+    nav {
+      background: white;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.02);
+      padding: 1rem 0;
+      position: sticky;
+      top: 0;
+      z-index: 99;
+      border-bottom: 1px solid #edf2f7;
+    }
+
+    nav .container {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+    }
+
+    .logo a {
+      font-weight: 800;
+      font-size: 1.65rem;
+      letter-spacing: -0.5px;
+      text-decoration: none;
+      background: linear-gradient(145deg, #1e3c72, #0f2c4e);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 2.2rem;
+      list-style: none;
+    }
+
+    .nav-links a {
+      text-decoration: none;
+      font-weight: 600;
+      color: #1e293b;
+      transition: 0.2s;
+      font-size: 1rem;
+      padding-bottom: 6px;
+      border-bottom: 2px solid transparent;
+    }
+
+    .nav-links a:hover {
+      color: #006233;
+      border-bottom-color: #f5c542;
+    }
+
+    /* ---------- HERO SECTION (name + NEW profile photo) ---------- */
+    .hero {
+      padding: 4rem 0 3.5rem;
+      background: white;
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.2fr 0.8fr;
+      gap: 2.5rem;
+      align-items: center;
+    }
+
+    .hero-content h1 {
+      font-size: 3.2rem;
+      font-weight: 800;
+      line-height: 1.1;
+      margin-bottom: 0.5rem;
+      color: #0a1f3b;
+    }
+
+    .hero-content h1 span {
+      background: linear-gradient(145deg, #006233, #024e29);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .subtitle {
+      font-size: 1.4rem;
+      font-weight: 500;
+      color: #3a4e6b;
+      margin-bottom: 1.8rem;
+      border-left: 6px solid #f5c542;
+      padding-left: 1.2rem;
+    }
+
+    .professional-badge {
+      display: flex;
+      gap: 0.8rem;
+      flex-wrap: wrap;
+      margin-bottom: 2.2rem;
+    }
+
+    .badge {
+      background: #eef2f6;
+      padding: 0.45rem 1.3rem;
+      border-radius: 50px;
+      font-size: 0.9rem;
+      font-weight: 600;
+      color: #1e3c72;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+    }
+
+    .badge i {
+      color: #006233;
+    }
+
+    .hero-social {
+      display: flex;
+      gap: 1.2rem;
+      margin-top: 1.2rem;
+    }
+
+    .hero-social a {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 52px;
+      height: 52px;
+      border-radius: 16px;
+      background: #f1f5f9;
+      color: #1e293b;
+      font-size: 1.7rem;
+      transition: all 0.25s ease;
+      box-shadow: 0 5px 12px rgba(0,0,0,0.02);
+    }
+
+    .hero-social a:hover {
+      background: #006233;
+      color: white;
+      transform: translateY(-6px);
+    }
+
+    /* ---------- PROFILE PHOTO (UPDATED with Google Drive direct link) ---------- */
+    .hero-image {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .profile-photo {
+      width: 300px;
+      height: 300px;
+      border-radius: 30px;
+      object-fit: cover;
+      box-shadow: 20px 20px 30px rgba(0,0,0,0.04);
+      border: 4px solid white;
+      outline: 1px solid rgba(0,98,51,0.2);
+      transition: transform 0.3s ease;
+    }
+
+    .profile-photo:hover {
+      transform: scale(1.02);
+    }
+
+    /* ---------- ABOUT / PROFESSIONAL SUMMARY ---------- */
+    .section {
+      padding: 5rem 0;
+    }
+
+    .bg-light {
+      background: #f9fbfd;
+    }
+
+    .section-title {
+      font-size: 2.2rem;
+      font-weight: 700;
+      margin-bottom: 1rem;
+      color: #0a1f3b;
+      position: relative;
+      padding-bottom: 0.75rem;
+    }
+
+    .section-title:after {
+      content: '';
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      width: 90px;
+      height: 4px;
+      background: #f5c542;
+      border-radius: 4px;
+    }
+
+    .about-content {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 3rem;
+      margin-top: 2rem;
+    }
+
+    .about-text p {
+      font-size: 1.1rem;
+      color: #33465c;
+      margin-bottom: 1.2rem;
+    }
+
+    .info-card {
+      background: white;
+      padding: 2rem;
+      border-radius: 24px;
+      box-shadow: 0 12px 30px rgba(0,0,0,0.03);
+      border: 1px solid #edf2f7;
+    }
+
+    .info-item {
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+      padding: 0.9rem 0;
+      border-bottom: 1px dashed #e2e8f0;
+    }
+
+    .info-item:last-child {
+      border-bottom: none;
+    }
+
+    .info-item i {
+      width: 32px;
+      color: #006233;
+      font-size: 1.3rem;
+    }
+
+    .info-item strong {
+      font-weight: 700;
+      color: #0f2c4e;
+      min-width: 100px;
+    }
+
+    /* ---------- SOCIAL ADDRESS (explicit links) ---------- */
+    .social-address {
+      background: white;
+      border-radius: 32px;
+      padding: 2.5rem 2rem;
+      box-shadow: 0 20px 35px rgba(0,98,51,0.04);
+      margin-top: 1.5rem;
+      border: 1px solid #e9f0e9;
+    }
+
+    .social-grid {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 1.5rem;
+      margin-top: 1.5rem;
+    }
+
+    .social-card {
+      flex: 1 1 200px;
+      background: #fbfdff;
+      padding: 1.6rem 0.8rem;
+      border-radius: 24px;
+      text-align: center;
+      transition: 0.2s;
+      border: 1px solid #f0f4fa;
+      text-decoration: none;
+      color: #1e293b;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 0.7rem;
+    }
+
+    .social-card i {
+      font-size: 2.6rem;
+      transition: 0.2s;
+    }
+
+    .social-card span {
+      font-weight: 700;
+      font-size: 1.1rem;
+    }
+
+    .social-card small {
+      font-size: 0.7rem;
+      color: #5f7d95;
+      word-break: break-all;
+      max-width: 100%;
+    }
+
+    .social-card:hover {
+      background: #006233;
+      color: white;
+      transform: scale(1.02);
+      border-color: #006233;
+    }
+
+    .social-card:hover i,
+    .social-card:hover span,
+    .social-card:hover small {
+      color: white;
+    }
+
+    /* ---------- PORTFOLIO / ACTIVITIES ---------- */
+    .portfolio-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 2rem;
+      margin-top: 2.5rem;
+    }
+
+    .portfolio-item {
+      background: white;
+      padding: 2rem 1.5rem;
+      border-radius: 24px;
+      box-shadow: 0 8px 18px rgba(0,0,0,0.02);
+      transition: 0.25s;
+      border: 1px solid #f1f5f9;
+    }
+
+    .portfolio-item:hover {
+      box-shadow: 0 20px 30px rgba(0,98,51,0.06);
+      border-color: #cbd5e0;
+    }
+
+    .portfolio-icon {
+      background: #eef6ef;
+      width: 70px;
+      height: 70px;
+      border-radius: 20px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 1.5rem;
+    }
+
+    .portfolio-icon i {
+      font-size: 2.6rem;
+      color: #006233;
+    }
+
+    .portfolio-item h3 {
+      font-size: 1.5rem;
+      margin-bottom: 0.7rem;
+      font-weight: 700;
+    }
+
+    /* ---------- CONTACT & FOOTER ---------- */
+    .contact-section {
+      background: #0a1f3b;
+      color: white;
+      padding: 3.5rem 0;
+      margin-top: 2rem;
+    }
+
+    .contact-flex {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .contact-flex h2 {
+      color: white;
+      font-size: 1.9rem;
+      font-weight: 700;
+    }
+
+    .contact-flex h2:after {
+      background: #f5c542;
+    }
+
+    .footer-bottom {
+      background: #05162b;
+      padding: 2rem 0;
+      color: #b3c6d9;
+      text-align: center;
+    }
+
+    .footer-social {
+      display: flex;
+      gap: 1.8rem;
+      justify-content: center;
+      margin-bottom: 1.5rem;
+    }
+
+    .footer-social a {
+      color: white;
+      background: rgba(255,255,255,0.06);
+      width: 48px;
+      height: 48px;
+      border-radius: 16px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.6rem;
+      transition: 0.2s;
+    }
+
+    .footer-social a:hover {
+      background: #f5c542;
+      color: #0a1f3b;
+    }
+
+    /* ---------- RESPONSIVE ---------- */
+    @media (max-width: 900px) {
+      .hero-grid { grid-template-columns: 1fr; text-align: center; }
+      .hero-content h1 { font-size: 2.7rem; }
+      .subtitle { border-left: none; border-bottom: 4px solid #f5c542; padding-bottom: 0.6rem; }
+      .hero-social { justify-content: center; }
+      .profile-photo { margin: 0 auto; }
+      .about-content { grid-template-columns: 1fr; }
+    }
+
+    @media (max-width: 700px) {
+      nav .container { flex-direction: column; gap: 0.8rem; }
+      .nav-links { gap: 1.2rem; flex-wrap: wrap; justify-content: center; }
+      .party-text { font-size: 1rem; }
+      .section-title { font-size: 1.9rem; }
+      .header-img { height: 35px; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- 🟩 HEADER with BANGLADESH NATIONAL PARTY + NEW header image (Google Drive) -->
+  <header class="party-highlight">
+    <div class="container">
+      <!-- 🔵 NEW: Header image from your Drive link (converted to direct) -->
+      <img class="header-img" 
+           src="https://drive.google.com/uc?export=view&id=1uLt1p4qBcTvdSncAk8vPJ7f6fPJecFdw" 
+           alt="BNP flag" 
+           onerror="this.style.display='none';">
+      <i class="fas fa-flag"></i>
+      <span class="party-text">Bangladesh National Party</span>
+      <i class="fas fa-leaf"></i>
+    </div>
+  </header>
+
+  <!-- STICKY NAVIGATION -->
+  <nav>
+    <div class="container">
+      <div class="logo">
+        <a href="#home">N.R. Purno</a>
+      </div>
+      <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#portfolio">Activities</a></li>
+        <li><a href="#social">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- MAIN HERO SECTION – name + NEW profile photo (Google Drive) -->
+  <section id="home" class="hero">
+    <div class="container hero-grid">
+      <div class="hero-content">
+        <h1>Nafiur Rahman<br><span>Purno</span></h1>
+        <div class="subtitle">Political Organizer · Public Policy Advocate</div>
+        <div class="professional-badge">
+          <span class="badge"><i class="fas fa-check-circle"></i> BNP Activist</span>
+          <span class="badge"><i class="fas fa-bullhorn"></i> Community Leader</span>
+          <span class="badge"><i class="fas fa-hand-holding-heart"></i> Social Worker</span>
+        </div>
+        <div class="hero-social">
+          <a href="https://www.facebook.com/share/1iDhGmNt1S/" target="_blank" rel="noopener noreferrer"><i class="fab fa-facebook"></i></a>
+          <a href="https://youtube.com/@npnafi-5065?si=QQzeXouLbCRFwPJk" target="_blank" rel="noopener noreferrer"><i class="fab fa-youtube"></i></a>
+          <a href="https://www.tiktok.com/@nafiur75?_r=1&_t=ZS-93pf7zoRCvg" target="_blank" rel="noopener noreferrer"><i class="fab fa-tiktok"></i></a>
+          <a href="https://www.instagram.com/nafiur880?igsh=MWE3a3czNXMxdmNnZQ==" target="_blank" rel="noopener noreferrer"><i class="fab fa-instagram"></i></a>
+        </div>
+      </div>
+      <!-- 🔵 NEW: Profile photo from your Drive link (converted to direct) -->
+      <div class="hero-image">
+        <img class="profile-photo" 
+             src="https://drive.google.com/uc?export=view&id=1fNhka1FMxciBaMsKL3kdKTQdi4-vWDS_" 
+             alt="Nafiur Rahman Purno"
+             onerror="this.src='https://via.placeholder.com/300x300?text=Nafiur+Rahman+Purno';">
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT SECTION (with updated phone number) -->
+  <section id="about" class="section bg-light">
+    <div class="container">
+      <h2 class="section-title">About Nafiur</h2>
+      <div class="about-content">
+        <div class="about-text">
+          <p><strong>Nafiur Rahman Purno</strong> is a dedicated organiser and grassroots leader affiliated with <strong>Bangladesh National Party</strong>. With a vision for democratic values and national development, he works closely with communities to bring positive change.</p>
+          <p>Based in Bangladesh, Nafiur focuses on youth engagement, policy dialogue, and humanitarian initiatives. His professional portfolio reflects integrity, commitment, and modern political communication.</p>
+          <div style="margin-top: 2rem;">
+            <span style="background: #006233; color: white; padding: 0.6rem 2rem; border-radius: 40px; font-weight: 600; display: inline-block;">
+              <i class="fas fa-phone-alt" style="margin-right: 8px;"></i> 01795938591
+            </span>
+          </div>
+        </div>
+        <div class="info-card">
+          <div class="info-item"><i class="fas fa-user"></i><strong>Full name</strong> <span>Nafiur Rahman Purno</span></div>
+          <div class="info-item"><i class="fas fa-landmark"></i><strong>Party</strong> <span>Bangladesh National Party</span></div>
+          <div class="info-item"><i class="fas fa-map-marker-alt"></i><strong>Location</strong> <span>Dhaka, Bangladesh</span></div>
+          <div class="info-item"><i class="fas fa-calendar-alt"></i><strong>Experience</strong> <span>8+ years in social work</span></div>
+          <div class="info-item"><i class="fas fa-globe"></i><strong>Languages</strong> <span>Bengali, English</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SOCIAL ADDRESS (Facebook, YouTube, TikTok, Instagram) -->
+  <section id="social" class="section" style="padding-top: 1.5rem;">
+    <div class="container">
+      <div class="social-address">
+        <h2 style="font-size: 1.9rem; font-weight: 700; margin-bottom: 0.2rem; color: #0a1f3b;">
+          <i class="fas fa-share-alt" style="color: #006233; margin-right: 12px;"></i>Social Address
+        </h2>
+        <p style="color: #3e5a70; margin-bottom: 1rem; font-size: 1.1rem;">Connect with Nafiur Rahman Purno on official platforms</p>
+        <div class="social-grid">
+          <a href="https://www.facebook.com/share/1iDhGmNt1S/" target="_blank" rel="noopener noreferrer" class="social-card">
+            <i class="fab fa-facebook" style="color: #1877f2;"></i>
+            <span>Facebook</span>
+            <small>@Nafiur.R.Purno</small>
+          </a>
+          <a href="https://youtube.com/@npnafi-5065?si=QQzeXouLbCRFwPJk" target="_blank" rel="noopener noreferrer" class="social-card">
+            <i class="fab fa-youtube" style="color: #ff0000;"></i>
+            <span>YouTube</span>
+            <small>@npnafi-5065</small>
+          </a>
+          <a href="https://www.tiktok.com/@nafiur75?_r=1&_t=ZS-93pf7zoRCvg" target="_blank" rel="noopener noreferrer" class="social-card">
+            <i class="fab fa-tiktok"></i>
+            <span>TikTok</span>
+            <small>@nafiur75</small>
+          </a>
+          <a href="https://www.instagram.com/nafiur880?igsh=MWE3a3czNXMxdmNnZQ==" target="_blank" rel="noopener noreferrer" class="social-card">
+            <i class="fab fa-instagram" style="color: #c32aa3;"></i>
+            <span>Instagram</span>
+            <small>@nafiur880</small>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PORTFOLIO / ACTIVITIES -->
+  <section id="portfolio" class="section bg-light">
+    <div class="container">
+      <h2 class="section-title">Portfolio & Initiatives</h2>
+      <div class="portfolio-grid">
+        <div class="portfolio-item">
+          <div class="portfolio-icon"><i class="fas fa-people-arrows"></i></div>
+          <h3>Grassroots Mobilization</h3>
+          <p>Organizing community dialogues and voter awareness campaigns under BNP’s youth wing.</p>
+        </div>
+        <div class="portfolio-item">
+          <div class="portfolio-icon"><i class="fas fa-chalkboard-teacher"></i></div>
+          <h3>Political Education</h3>
+          <p>Conducted 20+ workshops on leadership, digital activism and the constitution.</p>
+        </div>
+        <div class="portfolio-item">
+          <div class="portfolio-icon"><i class="fas fa-hand-holding-usd"></i></div>
+          <h3>Humanitarian Aid</h3>
+          <p>Coordinated relief programs during floods; distributed essentials across northern districts.</p>
+        </div>
+        <div class="portfolio-item">
+          <div class="portfolio-icon"><i class="fas fa-bullhorn"></i></div>
+          <h3>Digital Presence</h3>
+          <p>Strategic communication via social media to connect with the youth and diaspora.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CALL TO ACTION -->
+  <div class="contact-section">
+    <div class="container contact-flex">
+      <div>
+        <h2 style="color: white; margin-bottom: 0.8rem;">Stay connected</h2>
+        <p style="color: #d0e0ff; max-width: 500px;">Follow Nafiur Rahman Purno’s official pages for updates on public engagements and party activities.</p>
+      </div>
+      <div style="display: flex; gap: 1rem;">
+        <a href="#social" style="background: #f5c542; color: #0a1f3b; padding: 0.8rem 2.2rem; border-radius: 40px; font-weight: 700; text-decoration: none;">Social Hub →</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <footer class="footer-bottom">
+    <div class="container">
+      <div class="footer-social">
+        <a href="https://www.facebook.com/share/1iDhGmNt1S/" target="_blank" rel="noopener noreferrer"><i class="fab fa-facebook"></i></a>
+        <a href="https://youtube.com/@npnafi-5065?si=QQzeXouLbCRFwPJk" target="_blank" rel="noopener noreferrer"><i class="fab fa-youtube"></i></a>
+        <a href="https://www.tiktok.com/@nafiur75?_r=1&_t=ZS-93pf7zoRCvg" target="_blank" rel="noopener noreferrer"><i class="fab fa-tiktok"></i></a>
+        <a href="https://www.instagram.com/nafiur880?igsh=MWE3a3czNXMxdmNnZQ==" target="_blank" rel="noopener noreferrer"><i class="fab fa-instagram"></i></a>
+      </div>
+      <p style="font-size: 0.95rem;">© 2025 Nafiur Rahman Purno – Bangladesh National Party. All rights reserved.</p>
+      <p style="font-size: 0.85rem; margin-top: 0.5rem; opacity: 0.7;">Professional portfolio · dedicated to public service</p>
+    </div>
+  </footer>
+
+</body>
+</html>
